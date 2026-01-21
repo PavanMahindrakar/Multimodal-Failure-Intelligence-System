@@ -1,0 +1,23 @@
+{
+  "tabular_logistic_regression": {
+    "roc_auc": 0.9922535686186355,
+    "precision": 0.7525,
+    "recall": 0.9709677419354839,
+    "f1": 0.847887323943662,
+    "features": 24
+  },
+  "fusion_logistic_regression": {
+    "roc_auc": 0.9953917050691244,
+    "precision": 0.825136612021858,
+    "recall": 0.9741935483870968,
+    "f1": 0.893491124260355,
+    "features": 152
+  },
+  "fusion_mlp": {
+    "roc_auc": 0.9934607170956502,
+    "precision": 0.9043760129659644,
+    "recall": 0.9,
+    "f1": 0.9021827000808408,
+    "features": 152
+  }
+}

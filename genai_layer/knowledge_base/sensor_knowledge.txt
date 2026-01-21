@@ -1,0 +1,4 @@
+sensor_11: Core speed indicator. Sustained increase often correlates with compressor degradation.
+sensor_4: Vibration-related sensor. Persistent drift may indicate mechanical imbalance.
+sensor_12: Fuel flow efficiency indicator. Deviation suggests reduced combustion efficiency.
+sensor_15: Temperature margin indicator. Decreasing margin implies thermal stress.

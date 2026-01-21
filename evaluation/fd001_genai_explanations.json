@@ -1,0 +1,44 @@
+[
+  {
+    "engine_id": 54,
+    "cycle": 257,
+    "risk_level": "HIGH",
+    "failure_probability": 1.0,
+    "explanation": "Based on the current engine status of ID 54 at cycle 257, multiple degradation-related sensors have shown accelerating trends. Specifically, sensor_11 (Core speed indicator) has deviated, sensor_4 (Vibration-related sensor) has drifted, and there is a temporal degradation pattern observed. These findings suggest an increased risk of failure.\n\nTo prevent potential engine failure, it is recommended to schedule maintenance within the range of 15\u201325 cycles from the current cycle number. This proactive approach aims to mitigate further degradation and extend the service life of the engine.\n\nHowever, it's important to note that the estimated Remaining Useful Life (RUL) is currently unknown. Continuous monitoring and potential adjustments to the maintenance schedule may be necessary as more data becomes available.\n\nIn the meantime, stable sensor behavior across recent cycles typically indicates normal operation and does not require immediate action. The fuel flow efficiency indicator (sensor_12) and temperature margin indicator (sensor_15) have not shown significant deviations at this time.",
+    "key_factors": [
+      "sensor_11 deviation",
+      " sensor_4 drift",
+      " temporal degradation pattern",
+      "degradation trend inferred from recent operating history"
+    ],
+    "recommended_action": "Perform maintenance soon"
+  },
+  {
+    "engine_id": 5,
+    "cycle": 269,
+    "risk_level": "HIGH",
+    "failure_probability": 1.0,
+    "explanation": "Based on the current engine status of ID 5 at cycle 269, multiple degradation-related sensors have shown accelerating trends: sensor_11 (Core speed indicator) has deviated, sensor_4 (Vibration-related sensor) has drifted, and there is a temporal degradation pattern. These findings suggest an increased risk of failure, with a probability of 1.00.\n\nGiven the observed factors, it is recommended to schedule maintenance within the suggested range of 15\u201325 cycles to prevent potential engine failure. The maintenance should address compressor degradation indicated by sensor_11, mechanical imbalance indicated by sensor_4 drift, reduced combustion efficiency suggested by deviation in sensor_12, and thermal stress implied by decreasing margin in sensor_15.\n\nHowever, it's important to note that the Estimated Remaining Useful Life (RUL) is currently unknown. Further analysis or monitoring may be necessary to determine an accurate RUL before scheduling maintenance.",
+    "key_factors": [
+      "sensor_11 deviation",
+      " sensor_4 drift",
+      " temporal degradation pattern",
+      "degradation trend inferred from recent operating history"
+    ],
+    "recommended_action": "Perform maintenance soon"
+  },
+  {
+    "engine_id": 74,
+    "cycle": 166,
+    "risk_level": "HIGH",
+    "failure_probability": 1.0,
+    "explanation": "Based on the current engine status of ID 74 at cycle 166, multiple degradation-related sensors are exhibiting accelerating trends. Specifically, sensor_11 (Core speed indicator) is showing a deviation, sensor_4 (Vibration-related sensor) is displaying drift, and there is a temporal degradation pattern observed. These observations suggest compressor degradation, mechanical imbalance, and reduced combustion efficiency respectively.\n\nGiven the accelerating trends in these sensors, it is recommended to schedule maintenance within 15\u201325 cycles to prevent potential failure. The estimated Remaining Useful Life (RUL) cannot be determined at this time due to the unknown RUL estimation. However, the stable behavior of other sensors across recent cycles indicates normal operation and does not require immediate action for those specific components.",
+    "key_factors": [
+      "sensor_11 deviation",
+      " sensor_4 drift",
+      " temporal degradation pattern",
+      "degradation trend inferred from recent operating history"
+    ],
+    "recommended_action": "Perform maintenance soon"
+  }
+]

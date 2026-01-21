@@ -1,0 +1,108 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+.jupyter/
+
+# Data & Model Artifacts (local-only, large files)
+data/raw/
+data/processed/
+models/
+checkpoints/
+logs/
+outputs/
+reports/
+wandb/
+mlruns/
+.mlflow/
+
+# Vector stores & embeddings (large)
+vector_store/*.index
+vector_store/*.bin
+*.faiss
+*.pkl
+*.pickle
+
+# API / Environment
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Testing
+.pytest_cache/
+.coverage
+.tox/
+htmlcov/
+*.cover
+.hypothesis/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*~
+.tmp/
+
+# Node (if using any JS tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Large cache files
+.cache/
+huggingface/
+*.cache

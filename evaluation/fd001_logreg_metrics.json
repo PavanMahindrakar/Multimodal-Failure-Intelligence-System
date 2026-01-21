@@ -1,0 +1,13 @@
+{
+  "f1": 0.8630338733431517,
+  "features": 18,
+  "model": "logistic_regression",
+  "precision": 0.7940379403794038,
+  "recall": 0.9451612903225807,
+  "roc_auc": 0.9908565554136058,
+  "rolling_window": 20,
+  "rul_threshold": 30,
+  "seed": 42,
+  "threshold": 0.5,
+  "val_ratio": 0.2
+}

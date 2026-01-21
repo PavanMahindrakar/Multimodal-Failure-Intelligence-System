@@ -1,0 +1,5 @@
+If multiple degradation-related sensors show accelerating trends,
+maintenance should be scheduled within 15–25 cycles to prevent failure.
+
+Stable sensor behavior across recent cycles typically indicates
+normal operation and does not require immediate action.

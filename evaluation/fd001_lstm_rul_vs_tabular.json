@@ -1,0 +1,11 @@
+{
+  "lstm_rul_regression": {
+    "rmse": 22.947795501079728,
+    "mae": 16.251827239990234,
+    "epochs": 15,
+    "batch_size": 64,
+    "window_size": 30,
+    "sensors": 8,
+    "model": "lstm_rul_regression"
+  }
+}

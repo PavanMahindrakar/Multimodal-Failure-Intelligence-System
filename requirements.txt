@@ -1,0 +1,62 @@
+# Core Data Science & Numerics
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+scipy>=1.10.0,<2.0.0
+
+# Visualization
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+
+# Machine Learning Baselines
+scikit-learn>=1.3.0,<2.0.0
+xgboost>=2.0.0,<3.0.0
+lightgbm>=4.0.0,<5.0.0
+imbalanced-learn>=0.11.0,<1.0.0
+
+# Deep Learning (PyTorch)
+torch>=2.0.0,<3.0.0
+torchvision>=0.15.0,<1.0.0
+torchaudio>=2.0.0,<3.0.0
+torchmetrics>=0.13.0,<1.0.0
+captum>=0.6.0,<1.0.0
+
+# NLP & Text Processing
+nltk>=3.8.0,<4.0.0
+spacy>=3.6.0,<4.0.0
+
+# Explainability & Interpretability
+shap>=0.42.0,<1.0.0
+lime>=0.2.0,<1.0.0
+
+# GenAI / RAG Stack
+transformers>=4.33.0,<5.0.0
+sentence-transformers>=2.2.0,<3.0.0
+accelerate>=0.24.0,<1.0.0
+faiss-cpu>=1.7.0,<2.0.0
+langchain>=0.1.0,<1.0.0
+langchain-community>=0.1.0,<1.0.0
+openai>=1.0.0,<2.0.0
+tiktoken>=0.5.0,<1.0.0
+
+# FastAPI & Web
+fastapi>=0.104.0,<1.0.0
+uvicorn>=0.24.0,<1.0.0
+pydantic>=2.0.0,<3.0.0
+python-multipart>=0.0.6,<1.0.0
+
+# Utilities & Configuration
+tqdm>=4.66.0,<5.0.0
+joblib>=1.3.0,<2.0.0
+pyyaml>=6.0,<7.0.0
+requests>=2.31.0,<3.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Development & Notebooks
+jupyter>=1.0.0,<2.0.0
+jupyterlab>=4.0.0,<5.0.0
+ipykernel>=6.26.0,<7.0.0
+ipywidgets>=8.0.0,<9.0.0
+
+# Testing (optional)
+pytest>=7.4.0,<8.0.0
+pytest-cov>=4.1.0,<5.0.0
