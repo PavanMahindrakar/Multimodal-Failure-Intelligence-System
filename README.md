@@ -463,8 +463,8 @@ If you use this project in your research, please cite:
 
 ## 👨‍💻 Author
 
-**Pavan Mahindrakar**
-Applied Machine Learning Engineer | Applied Researcher
+**Pavan Mahindrakar** -
+Applied Machine Learning Engineer | Applied AIML Researcher
 
 - GitHub: [@PavanMahindrakar](https://github.com/PavanMahindrakar)
 - Focus: AIML systems for industrial diagnostics and decision support
@@ -473,7 +473,7 @@ Applied Machine Learning Engineer | Applied Researcher
 
 ## 📄 License
 
-This project is licensed under the **MIT License** – see [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**.
 
 ---
 
